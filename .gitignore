@@ -17,6 +17,9 @@
 /wp-*.php
 /xmlrpc.php
 
+/.idea
+/.vscode
+
 *.superpowers
 /wp-content/themes/koupra/docs/superpowers
 
