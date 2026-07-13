@@ -1,0 +1,12 @@
+{
+    "liveSassCompile.settings.forceBaseDirectory": "/wp-content/themes/koupra/assets/scss",
+    "liveSassCompile.settings.generateMap": false,
+    "liveSassCompile.settings.formats": [
+        {
+            "format": "compressed",
+            "extensionName": ".min.css",
+            "savePath": "/wp-content/themes/koupra/assets/css",
+        }
+    ],
+    "git.ignoreLimitWarning": true,
+}

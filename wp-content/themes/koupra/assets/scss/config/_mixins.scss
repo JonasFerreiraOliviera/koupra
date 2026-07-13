@@ -1,0 +1,33 @@
+$grid-breakpoints: (
+        xs: 0,
+        sm: 576px,
+        md: 768px,
+        lg: 992px,
+        xl: 1200px,
+        xxl: 1400px,
+);
+
+@mixin mq-for-mobile-small {
+    @media (min-width: 0px) and (max-width: 360px) {
+        @content;
+    }
+}
+
+@mixin mq-for-mobile {
+    @media (min-width: 0px) and (max-width: map-get($map: $grid-breakpoints, $key: md)) {
+        @content;
+    }
+}
+
+@mixin mq-for-tablet {
+    @media (min-width: map-get($map: $grid-breakpoints, $key: sm)) and (max-width: map-get($map: $grid-breakpoints, $key: lg)) {
+        @content;
+    }
+}
+
+
+@mixin mq-for-desktop {
+    @media (min-width: map-get($map: $grid-breakpoints, $key: lg)) {
+        @content;
+    }
+}

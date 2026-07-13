@@ -1,0 +1,190 @@
+@import "config/mixins";
+
+main {
+    .recent-reviews {
+        padding: 64px 32px 64px;
+
+        .head {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            margin-bottom: 32px;
+
+            a {
+                font-weight: 600;
+                font-size: 14px;
+                color: var(--ink-soft);
+                border-bottom: 2px solid rgba(20, 19, 15, .15);
+                padding-bottom: 2px
+            }
+        }
+    }
+
+    .hero {
+        padding: 56px 32px 64px;
+        display: grid;
+        grid-template-columns:1fr 1fr;
+        gap: 56px;
+        align-items: center;
+
+        .hero-content {
+            .titles {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                margin-bottom: 22px;
+
+                .separator {
+                    height: 1px;
+                    width: 44px;
+                    background: rgba(242, 239, 231, .3);
+                }
+
+                .category {
+                    font-size: 11px;
+                    letter-spacing: .14em;
+                    text-transform: uppercase;
+                    color: rgba(242, 239, 231, .55);
+                }
+            }
+
+            h1 {
+                font-size: 52px;
+                line-height: 1.02;
+                margin-bottom: 20px;
+            }
+
+            .excerpt {
+                font-size: 17px;
+                line-height: 1.55;
+                color: rgba(242, 239, 231, .72);
+                margin: 0 0 30px;
+                max-width: 460px;
+            }
+
+            .notes {
+                display: flex;
+                align-items: center;
+                gap: 24px;
+
+                .info {
+                    display: flex;
+                    align-items: center;
+                    gap: 12px;
+                }
+
+                .d_note {
+                    font-family: var(--display);
+                    font-weight: 700;
+                    font-size: 40px;
+                    color: var(--s-hi)
+                }
+
+                .details {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 3px;
+
+                    span {
+                        &:first-of-type {
+                            font-size: 11px;
+                            color: rgba(242, 239, 231, .5);
+                        }
+
+                        &:last-of-type {
+                            font-size: 11px;
+                            letter-spacing: .1em;
+                            font-weight: 700;
+                            color: var(--s-hi);
+                        }
+                    }
+                }
+            }
+        }
+
+        figure {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            aspect-ratio: 16/10;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-fit: cover;
+            }
+        }
+    }
+
+    .news {
+        padding: 64px 32px 72px;
+        display: grid;
+        grid-template-columns:1.15fr .85fr;
+        gap: 56px;
+
+        .new-article {
+            display: flex;
+            gap: 18px;
+            padding: 18px 0;
+            border-top: 1px solid var(--line);
+            align-items: center;
+
+            figure {
+                width: 96px;
+                height: 64px;
+                flex: none;
+                border-radius: 10px;
+                overflow: hidden;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+
+            .info {
+                display: flex;
+                gap: 10px;
+                margin-bottom: 6px;
+
+                .category {
+                    font-size: 10px;
+                    letter-spacing: .1em;
+                    text-transform: uppercase;
+                    color: var(--accent);
+                    font-weight: 700;
+                }
+
+                .time {
+                    font-size: 11px;
+                    color: var(--muted);
+                }
+            }
+
+            h3 {
+                font-size: 17px;
+                line-height: 1.2;
+            }
+        }
+    }
+}
+
+@include mq-for-mobile {
+    main {
+        .hero {
+            display: flex;
+            flex-direction: column;
+
+            figure {
+                width: 100%;
+            }
+        }
+
+        .news {
+            grid-template-columns: auto;
+            padding: 64px 20px 72px;
+        }
+    }
+}

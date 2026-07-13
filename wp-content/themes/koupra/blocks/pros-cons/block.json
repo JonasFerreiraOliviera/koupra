@@ -1,0 +1,32 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "koupra/pros-cons",
+    "title": "Prós e Contras",
+    "category": "text",
+    "icon": "list-view",
+    "description": "Lista de prós e contras em duas colunas.",
+    "textdomain": "koupra",
+    "attributes": {
+        "titlePros": {
+            "type": "string",
+            "default": "Clientes elogiam"
+        },
+        "pros": {
+            "type": "string",
+            "default": ""
+        },
+        "titleCons": {
+            "type": "string",
+            "default": "Clientes reclamam"
+        },
+        "cons": {
+            "type": "string",
+            "default": ""
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "editorScript": "koupra-pros-cons-editor"
+}

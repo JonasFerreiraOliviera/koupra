@@ -1,0 +1,60 @@
+:root {
+    --paper: #f2efe7;
+    --ink: #14130f;
+    --ink-soft: #57534a;
+    --muted: #8a8578;
+    --line: rgba(20, 19, 15, .12);
+    --card: #fffdf8;
+    --accent: #ff4425;
+    --s-hi: #3fb54a;
+    --s-good: #8bc21f;
+    --s-mid: #e8912d;
+    --s-low: #d64545;
+    --display: 'Space Grotesk', system-ui, sans-serif;
+    --body: 'Public Sans', system-ui, sans-serif;
+    --mono: 'Space Mono', ui-monospace, monospace;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+
+    .btn {
+        cursor: pointer;
+    }
+}
+
+h1, h2, h3 {
+    font-family: var(--display);
+    letter-spacing: -.02em;
+    margin: 0
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer
+}
+
+img {
+    max-width: 100%;
+    display: block
+}
+
+figure {
+    line-height: 1;
+    margin-bottom: 0;
+}
+
+::selection {
+    background: var(--accent);
+    color: #fff
+}
