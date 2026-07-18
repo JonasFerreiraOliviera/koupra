@@ -19,6 +19,7 @@
 
 /.idea
 /.vscode
+*.DS_Store
 
 *.superpowers
 /wp-content/themes/koupra/docs/superpowers

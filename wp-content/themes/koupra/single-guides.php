@@ -49,7 +49,23 @@
         </div>
     </section>
 
-    <section class="wrap-md guide-article">
+    <?php if ( has_post_thumbnail() ) :
+        $img_id  = get_post_thumbnail_id( get_the_ID() );
+        $caption = wp_get_attachment_caption( $img_id );
+    ?>
+    <figure class="wrap-lg guide-hero">
+        <?= wp_get_attachment_image( $img_id, 'large', false, [
+                'alt' => get_the_title(), 'loading' => 'eager', 'class' => 'ph',
+                'style' => 'width:100%;height:auto;display:block',
+        ]); ?>
+
+        <?php if ( $caption ) : ?>
+            <figcaption class="mono"><?= esc_html( $caption ); ?></figcaption>
+        <?php endif; ?>
+    </figure>
+    <?php endif; ?>
+
+    <section class="wrap-md guide-article" style="display:block;">
         <?= apply_filters( 'the_content', get_the_content() ); ?>
     </section>
 
